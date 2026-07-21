@@ -1,0 +1,6 @@
+{
+  "name": "Lord Maharshi Gautam English Academy",
+  "description": "The official website and interactive portal for Lord Maharshi Gautam English Academy in Ramnagar Pali, featuring school details, faculty directory, academic programs, admissions enrollment, alumni news, and a rich student-parent-teacher portal.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
